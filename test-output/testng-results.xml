@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="5" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Report configuration]]>
+    </line>
+    <line>
+      <![CDATA[Connected to Database]]>
+    </line>
+    <line>
+      <![CDATA[Pre-Condition Satisfied]]>
+    </line>
+    <line>
+      <![CDATA[Test Executed Failed]]>
+    </line>
+    <line>
+      <![CDATA[Post-Condition Satisfied]]>
+    </line>
+    <line>
+      <![CDATA[Disconnected to Database]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-06-26T07:57:15 IST" name="Suite" finished-at="2026-06-26T07:58:09 IST" duration-ms="54041">
+    <groups>
+    </groups>
+    <test started-at="2026-06-26T07:57:15 IST" name="Test" finished-at="2026-06-26T07:58:09 IST" duration-ms="54041">
+      <class name="saucedemoTest.Swag_labs_Testscript">
+        <test-method is-config="true" signature="Before_suite()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:15 IST" name="Before_suite" finished-at="2026-06-26T07:57:15 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Connected to Database]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Before_suite -->
+        <test-method is-config="true" signature="Before_Test()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:15 IST" name="Before_Test" finished-at="2026-06-26T07:57:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Pre-Condition Satisfied]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Before_Test -->
+        <test-method is-config="true" signature="Before_class()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:15 IST" name="Before_class" finished-at="2026-06-26T07:57:17 IST" duration-ms="1863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Before_class -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:19 IST" name="BeforeMethod" finished-at="2026-06-26T07:57:20 IST" duration-ms="1463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="SWAGTEST(int,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:20 IST" name="SWAGTEST" data-provider="Items_to_card" finished-at="2026-06-26T07:57:25 IST" duration-ms="4388" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[KRISHNAGOPALAN]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[S]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[631502']]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SWAGTEST -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:25 IST" name="AfterMethod" finished-at="2026-06-26T07:57:25 IST" duration-ms="392" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:25 IST" name="BeforeMethod" finished-at="2026-06-26T07:57:25 IST" duration-ms="515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="SWAGTEST(int,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:25 IST" name="SWAGTEST" data-provider="Items_to_card" finished-at="2026-06-26T07:57:31 IST" duration-ms="5229" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[KRISHNAGOPALAN]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[S]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[631502']]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SWAGTEST -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:31 IST" name="AfterMethod" finished-at="2026-06-26T07:57:31 IST" duration-ms="524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:31 IST" name="BeforeMethod" finished-at="2026-06-26T07:57:32 IST" duration-ms="628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="SWAGTEST(int,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:32 IST" name="SWAGTEST" data-provider="Items_to_card" finished-at="2026-06-26T07:57:39 IST" duration-ms="6773" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[KRISHNAGOPALAN]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[S]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[631502']]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SWAGTEST -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:39 IST" name="AfterMethod" finished-at="2026-06-26T07:57:39 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:39 IST" name="BeforeMethod" finished-at="2026-06-26T07:57:39 IST" duration-ms="607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="SWAGTEST(int,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:39 IST" name="SWAGTEST" data-provider="Items_to_card" finished-at="2026-06-26T07:57:47 IST" duration-ms="7950" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[KRISHNAGOPALAN]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[S]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[631502']]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SWAGTEST -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:47 IST" name="AfterMethod" finished-at="2026-06-26T07:57:48 IST" duration-ms="414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:48 IST" name="BeforeMethod" finished-at="2026-06-26T07:57:48 IST" duration-ms="542" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="SWAGTEST(int,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:48 IST" name="SWAGTEST" data-provider="Items_to_card" finished-at="2026-06-26T07:57:58 IST" duration-ms="9300" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[KRISHNAGOPALAN]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[S]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[631502']]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SWAGTEST -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:58 IST" name="AfterMethod" finished-at="2026-06-26T07:57:58 IST" duration-ms="448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:58 IST" name="BeforeMethod" finished-at="2026-06-26T07:57:59 IST" duration-ms="584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="SWAGTEST(int,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:57:59 IST" name="SWAGTEST" data-provider="Items_to_card" finished-at="2026-06-26T07:58:08 IST" duration-ms="8895" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[KRISHNAGOPALAN]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[S]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[631502']]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [6] but found [5]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [6] but found [5]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at business_Utilities.Swag_labs_elements_PRODUCTLIST_page.Swag_labs_Add_to_cart_(Swag_labs_elements_PRODUCTLIST_page.java:71)
+at saucedemoTest.Swag_labs_Testscript.SWAGTEST(Swag_labs_Testscript.java:29)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+            <line>
+              <![CDATA[Test Executed Failed]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- SWAGTEST -->
+        <test-method is-config="true" signature="AfterMethod()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:58:08 IST" name="AfterMethod" finished-at="2026-06-26T07:58:08 IST" duration-ms="450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterMethod -->
+        <test-method is-config="true" signature="AfterClass()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:58:08 IST" name="AfterClass" finished-at="2026-06-26T07:58:09 IST" duration-ms="545" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterClass -->
+        <test-method is-config="true" signature="After_Test()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:58:09 IST" name="After_Test" finished-at="2026-06-26T07:58:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Post-Condition Satisfied]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- After_Test -->
+        <test-method is-config="true" signature="After_suite()[pri:0, instance:saucedemoTest.Swag_labs_Testscript@65d09a04]" started-at="2026-06-26T07:58:09 IST" name="After_suite" finished-at="2026-06-26T07:58:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Disconnected to Database]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- After_suite -->
+      </class> <!-- saucedemoTest.Swag_labs_Testscript -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
