@@ -31,6 +31,7 @@ public void Before_suite() {
 public void Before_Test() {
 	Reporter.log("Pre-Condition Satisfied",true);
 }
+//@Parameters(Browser)
 @BeforeClass
 public void Before_class() throws Throwable {
 	String BROWSER=pro.swag_property("Browser");

@@ -10,7 +10,7 @@ import business_Utilities.Swag_labs_elements_CHECKOUT_page;
 import business_Utilities.Swag_labs_elements_PRODUCTLIST_page;
 import generic_Utilities.Swag_Utility_Excel;
 
-public class Swag_labs_Testscript extends Baseclass {
+public class Swag_labs_Test extends Baseclass {
 @DataProvider
 public Object[][] Items_to_card() throws Throwable{
 	Swag_Utility_Excel excel = new Swag_Utility_Excel();

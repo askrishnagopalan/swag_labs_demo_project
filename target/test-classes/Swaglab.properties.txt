@@ -1,0 +1,4 @@
+Browser : edge
+Url : https://www.saucedemo.com/?utm_source=chatgpt.com
+Username :standard_user
+Password :secret_sauce
