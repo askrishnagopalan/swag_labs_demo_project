@@ -5,6 +5,7 @@ import java.time.Duration;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.Reporter;
 import org.testng.annotations.AfterClass;
@@ -39,7 +40,16 @@ public void Before_class() throws Throwable {
 	if(BROWSER.equalsIgnoreCase("Chrome")) {
 		driver=new ChromeDriver();}
 	else if(BROWSER.equalsIgnoreCase("Edge")){
-		driver=new EdgeDriver();
+		//driver=new EdgeDriver();
+		EdgeOptions options = new EdgeOptions();
+
+	    options.addArguments("--headless=new");
+	    options.addArguments("--disable-gpu");
+	    options.addArguments("--no-sandbox");
+	    options.addArguments("--disable-dev-shm-usage");
+	    options.addArguments("--remote-allow-origins=*");
+
+	    driver = new EdgeDriver(options);
 	}
 	else driver= new FirefoxDriver();
 
